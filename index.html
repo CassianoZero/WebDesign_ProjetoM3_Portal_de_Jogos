@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Jogos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal de Jogos</h1>
+        <p>Escolha um jogo e divirta-se!</p>
+    </header>
+
+    <main>
+
+        <section class="jogos" id="listaJogos">
+
+            <div class="card">
+                <span class="tag">Disponível</span>
+                <h2>Campo Minado</h2>
+                <p>Encontre todas as casas seguras sem clicar na bomba.</p>
+
+                <button onclick="abrirCampoMinado()">
+                    Jogar agora
+                </button>
+            </div>
+
+            <div class="card desabilitado">
+                <span class="tag tag-breve">Em breve</span>
+                <h2>Outros Jogos</h2>
+                <p>Novos jogos poderão ser adicionados futuramente.</p>
+            </div>
+
+        </section>
+
+        <section id="campoMinado" class="oculto area-jogo">
+
+            <div class="topo-jogo">
+                <div>
+                    <h2>Campo Minado</h2>
+                    <p>Teste sua sorte e tente completar o tabuleiro.</p>
+                </div>
+
+                <button class="botao-secundario" onclick="fecharCampoMinado()">
+                    Voltar
+                </button>
+            </div>
+
+            <div class="painel-instrucoes">
+                <h3>Como jogar</h3>
+                <ul>
+                    <li>Clique nos quadrados para revelar as casas.</li>
+                    <li>Casas seguras aumentam sua pontuação.</li>
+                    <li>Se encontrar a bomba, o jogo termina.</li>
+                    <li>Para vencer, encontre todas as casas seguras.</li>
+                </ul>
+            </div>
+
+            <div class="placar">
+                <div class="item-placar">
+                    <span>Pontuação</span>
+                    <strong id="pontuacao">0</strong>
+                </div>
+
+                <div class="item-placar">
+                    <span>Casas seguras</span>
+                    <strong><span id="casasSeguras">0</span>/8</strong>
+                </div>
+
+                <div class="item-placar">
+                    <span>Recorde</span>
+                    <strong id="recorde">0</strong>
+                </div>
+            </div>
+
+            <p id="mensagem" class="mensagem">
+                Clique em uma célula para começar.
+            </p>
+
+            <div id="tabuleiro" aria-label="Tabuleiro do Campo Minado"></div>
+
+            <div class="acoes-jogo">
+                <button onclick="reiniciarJogo()">
+                    Novo Jogo
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
